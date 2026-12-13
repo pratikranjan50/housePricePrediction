@@ -1,0 +1,6 @@
+Model,R2 (log price),R2 (lacs),MAE (lacs),RMSE (lacs),Typical % error
+LightGBM,0.899,0.864,16.996,42.479,13.333
+Random Forest,0.89,0.846,17.729,45.28,13.521
+Gradient Boosting,0.889,0.83,18.505,47.53,14.603
+Linear Regression,0.857,0.842,20.79,45.728,17.087
+Decision Tree,0.845,0.75,22.368,57.617,16.883
