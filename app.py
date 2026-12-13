@@ -32,8 +32,8 @@ st.write("Enter the details of a house and the model will estimate its price.")
 # -------------------------------------------------------------------------------------
 @st.cache_resource
 def load_files():
-    model = joblib.load("model_files/model.joblib")
-    encoder = joblib.load("model_files/encoder.joblib")
+    model = joblib.load("housePrediction.pkl")
+    encoder = joblib.load("localityEncoder.pkl")
     with open("model_files/columns.json") as f:
         columns = json.load(f)
     lookup = pd.read_csv("model_files/locality_lookup.csv")
